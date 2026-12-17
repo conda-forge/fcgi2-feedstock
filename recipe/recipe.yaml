@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: fcgi2
-  version: "2.4.7"
+  version: "2.4.8"
 
 package:
   name: ${{ name|lower }}
@@ -10,10 +10,10 @@ package:
 
 source:
   url: https://github.com/FastCGI-Archives/fcgi2/archive/refs/tags/${{ version }}.tar.gz
-  sha256: e41ddc3a473b555bdc0cbd80703dcb1f4610c1a7700d3b9d3d0c14a416e1074b
+  sha256: 972031fbc9fa16d87f87fe9ce667689a907ef7edf68d6ea987c9835b06291da4
 
 build:
-  number: 3
+  number: 0
 
 requirements:
   build:
